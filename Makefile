@@ -26,7 +26,7 @@ bench: openmp
 	./main_openmp 4 data/config.txt
 
 plots:
-	python3 -I scripts/plot_benchmarks.py
+	python3 scripts/plot_benchmarks.py
 
 clean:
 	rm -f main_seq main_openmp main_mpi test_simulation test_rle test_pgm
